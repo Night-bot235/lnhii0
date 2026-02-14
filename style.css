@@ -1,0 +1,111 @@
+body {
+    background-image: url('https://i.pinimg.com/736x/7e/c2/9b/7ec29b15b6abd5a900614e36cc4b1e38.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.container {
+    background-color: rgba(4, 6, 121, 0.4);
+    padding: 20px; 
+    border-radius: 15px;
+    text-align: center;
+    max-width: 400px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.6);
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    margin: 0 auto;
+}
+.profile-picture {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    padding: 4px; 
+    background: linear-gradient(90deg,rgb(0, 0, 0) 0%, rgb(3, 3, 95) 35%, rgb(8, 51, 194) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-picture img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.username {
+    font-size: 2em;
+    margin: 0;
+}
+
+.bio {
+    font-size: 1.1em;
+    color: #aaaaaa;
+    margin-top: 5px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.links li {
+    margin-bottom: 15px;
+}
+
+.links a {
+    display: block;
+    background-color: rgba(255, 255, 255, 0.1); 
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px); 
+    -webkit-backdrop-filter: blur(5px); 
+    position: relative;
+    overflow: hidden;
+}
+
+.links a:hover {
+    background-color: rgba(255, 255, 255, 0.2); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    transform: scale(1.03);
+}
+
+.links a .hover-text {
+    display: none;
+}
+
+.links a:hover .original-text {
+    display: none;
+}
+.links a:hover .hover-text {
+    display: inline; 
+}
+
+.links a i {
+    margin-right: 10px;
+    width: 20px;
+} 
